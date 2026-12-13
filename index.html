@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dave Lin — Software Engineer in Taipei building backend systems, cloud infrastructure, and AI-driven workflows."
+    />
+    <meta name="theme-color" content="#FFF9F2" />
+    <title>Dave Lin | Software Engineer</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FFF9F2'/%3E%3Cpath d='M14 24 L18 8 L28 18 L36 18 L46 8 L50 24 C53 29 53 46 44 52 C38 56 26 56 20 52 C11 46 11 29 14 24Z' fill='%23D9772B'/%3E%3Cpath d='M21 52 L28 28 L32 23 L36 28 L43 52 Z' fill='%23FFF9F2'/%3E%3Ccircle cx='24' cy='32' r='3.5' fill='%235E7443'/%3E%3Ccircle cx='40' cy='32' r='3.5' fill='%235E7443'/%3E%3Cellipse cx='32' cy='39' rx='3.2' ry='2.2' fill='%23E49C91'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        var stored = localStorage.getItem("portfolio-theme");
+        var theme = stored === "dark" || stored === "light" ? stored : "light";
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+      (function (l) {
+        if (l.search[1] === "/") {
+          var decoded = l.search
+            .slice(1)
+            .split("&")
+            .map(function (s) {
+              return s.replace(/~and~/g, "&");
+            })
+            .join("?");
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash
+          );
+        }
+      })(window.location);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
